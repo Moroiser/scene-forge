@@ -45,7 +45,7 @@ python3 -m depth_anything_3.cli colmap ./colmap_data/ --export-dir output/
 - `--export-format glb`: 输出格式（glb/ply）
 - `--device cuda`: 设备
 
-### 对 scene-forge 项目的意义
+### 对 image-3d-scene-reconstruction 项目的意义
 
 **DA3Metric-Large 就是我们的 MVP 核心引擎！** 单张图片直接出：
 - 深度图 → 点云 → GLB 3D 模型

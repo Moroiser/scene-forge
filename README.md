@@ -1,6 +1,6 @@
-# Scene Forge | 图像三维场景重建
+# Image 3D Scene Reconstruction | 图像3D场景重建
 
-> Reconstruct 3D scenes from satellite images or photos. 通过卫星图或普通照片重建三维场景结构。
+> Reconstruct 3D scenes from satellite images or photos. 通过卫星图或普通照片重建3D场景结构。
 
 ## 项目状态
 
@@ -46,7 +46,7 @@
 ## 项目目录
 
 ```
-scene-forge/
+image-3d-scene-reconstruction/
 ├── README.md           # 项目总览（本文件）
 └── references/         # 参考资料（文献、论文笔记）
     ├── amazon-lpm-building-polygon.md  # LPM: LLM 直接生成建筑多边形
